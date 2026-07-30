@@ -1,5 +1,7 @@
 # 💫 About Me:
-Hey there! I'm Sameeksha Mutagekar, a Computer Science Engineering student with a passion for technology, learning, and innovation.<br><br>I enjoy exploring new technologies, solving problems, and continuously expanding my skills. Beyond academics, I love participating in technical activities, learning new concepts, and taking on challenges that help me grow both personally and professionally.<br><br>Feel free to connect with me if you'd like to collaborate, share ideas, or simply say hello!
+Hey there! I'm Sameeksha Mutagekar, Professional daydreamer, coffee enthusiast, and aspiring developer turning ideas into code. Constantly learning, creating, and chasing dreams one project at a time. Transforming challenges into opportunities while adding a little creativity to everything I do.<br><br>
+
+Feel free to connect with me if you'd like to collaborate, share ideas, or simply say hello!
 
 
 ## 🌐 Socials:
