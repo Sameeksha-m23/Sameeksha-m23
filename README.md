@@ -1,6 +1,6 @@
 # 💫 About Me:
 Hey there! I'm Sameeksha Mutagekar <br><br>
-A Professional daydreamer, coffee enthusiast, and aspiring developer turning ideas into code. Constantly learning, creating, and chasing dreams one project at a time. Transforming challenges into opportunities while adding a little creativity to everything I do.<br><br>
+Professional daydreamer, coffee enthusiast, and aspiring developer turning ideas into code. Constantly learning, creating, and chasing dreams one project at a time. Transforming challenges into opportunities while adding a little creativity to everything I do.<br><br>
 
 Feel free to connect with me if you'd like to collaborate, share ideas, or simply say hello!
 
